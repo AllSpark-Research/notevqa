@@ -5,7 +5,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-NoteVQA-red)](https://arxiv.org/abs/2609.15695)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-NoteVQA-blue)](https://huggingface.co/datasets/AllSpark-Research/NoteVQA)
 
-**Haonan Jiang, Guojian Zhan, Jiancong Xie, Shijun Wan, Dongjia Zhao, Cheng Chen, Yahui Liu, Yao Hu, Chuan Mu**
+**Haonan Jiang, Guojian Zhan, Jiancong Xie, Shijun Wan, Dongjia Zhao, Cheng Chen, Yahui Liu, Chuan Mu**
 
 *AllSpark Team*
 
