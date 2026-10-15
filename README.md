@@ -2,6 +2,7 @@
 <div align="center">
 
 [![📝 arXiv](https://img.shields.io/badge/📝%20arXiv-NoteVQA-red)](https://arxiv.org/abs/2609.15695)
+[![🤗 Dataset](https://img.shields.io/badge/🤗%20HuggingFace-NoteVQA-blue)](https://huggingface.co/datasets/AllSpark-Research/NoteVQA)
 
 </div>
 
