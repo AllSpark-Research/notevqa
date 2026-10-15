@@ -15,7 +15,7 @@ Vision-language models (VLMs) increasingly power consumer-facing AI search, yet 
 
 ## 🛠️ Method
 <div align="center">
-  <img src="assets/teaser.png" alt="Embed-RL Teaser" width="90%" height="auto"/>
+  <img src="assets/teaser.png" alt="NoteVQA Teaser" width="90%" height="auto"/>
   <p><em>Figure 1: Overview of NoteVQA.</em></p>
 </div>
 
@@ -34,6 +34,23 @@ Vision-language models (VLMs) increasingly power consumer-facing AI search, yet 
   <img src="assets/result.png" alt="Experimental Results" width="90%" height="auto"/>
 </div>
 
+
+### Quick start
+
+```bash
+# 1) AgenticInterleave main run
+export SERPER_API_KEY=...                 # https://serper.dev (web & image search)
+export QA_BASE_URL=http://localhost:8000/v1
+export QA_MODEL=your-model
+export EVAL_DATA_ROOT=/path/to/notevqa_eval_data
+cd agentic_interleave
+bash run_agentic_interleave.sh
+
+# 2) IVR-12 scoring
+cd ../ivr12
+python ivr12_score.py --source gold       # score human-audited references
+python ivr12_score.py --help              # full argument list
+```
 
 ## 📄 Citation
 ```bibtex
